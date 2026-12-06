@@ -1,3 +1,5 @@
+![dewfin](banner.jpg)
+
 # dewfin
 
 dew + fin，一个名字的两半。
